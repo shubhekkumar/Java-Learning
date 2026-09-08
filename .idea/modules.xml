@@ -3,6 +3,7 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.iml" filepath="$PROJECT_DIR$/.iml" />
+      <module fileurl="file://$PROJECT_DIR$/STREAM API/STREAM API.iml" filepath="$PROJECT_DIR$/STREAM API/STREAM API.iml" />
     </modules>
   </component>
 </project>
